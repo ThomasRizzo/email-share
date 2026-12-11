@@ -12,6 +12,10 @@
     <Version>1.0.0</Version>
     <Product>Email Share</Product>
     <Description>Share the screen and the Edge page by email.</Description>
+    <!-- DirectWriteForwarder is mixed-mode and cannot be loaded from a single-file bundle. -->
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+    <NoWarn>$(NoWarn);NETSDK1244</NoWarn>
   </PropertyGroup>
 
   <ItemGroup>
